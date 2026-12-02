@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # YTFLOW
 
 A self-hostable YouTube media utility built with Next.js, FastAPI, yt-dlp and FFmpeg. It supports individual YouTube video URLs, metadata analysis, MP3 extraction and MP4 video downloads where the source exposes compatible formats.
@@ -163,3 +164,7 @@ Then use the browser workflow to analyze a video you are authorized to download,
 ## License
 
 Choose and add a license appropriate to your distribution and jurisdiction before publishing.
+=======
+# ytflow
+YTFLOW - YouTube Video and Audio Downloader
+>>>>>>> 5371fa1a0034fafc361070523ac2e470e6eef9f9
